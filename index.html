@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vishal's Burgers</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent:#e63946;
+      --accent-2:#f4a261;
+      --muted:#f8f9fa;
+      --dark:#212529;
+    }
+    body{
+      font-family:"Montserrat",sans-serif;
+      color:var(--dark);
+    }
+
+    /* HERO IMAGE */
+    .hero{
+      background:url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      min-height:56vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      text-align:center;
+      position:relative;
+    }
+    .hero::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.5);
+    }
+    .hero .hero-inner{position:relative;z-index:1;}
+
+    .menu-item img{
+      height:190px;
+      object-fit:cover;
+      width:100%;
+      border-radius:8px;
+    }
+
+    /* TESTIMONIALS */
+    .testimonials-wrapper{
+      overflow:hidden;
+      position:relative;
+    }
+    .testimonials {
+      display:flex;
+      gap:1rem;
+      scroll-behavior:smooth;
+    }
+    .testimonial{
+      flex:0 0 280px;
+      background:#fff;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      border-radius:12px;
+      padding:1rem;
+    }
+    .testimonial img{
+      width:48px;
+      height:48px;
+      border-radius:50%;
+      object-fit:cover;
+      margin-right:0.75rem;
+    }
+    .testimonial p{
+      font-size:0.9rem;
+      margin-bottom:0;
+      line-height:1.4;
+    }
+
+    footer{background:var(--dark);color:white;padding:1.5rem 0;}
+    .chip{display:inline-block;background:var(--muted);padding:0.35rem 0.6rem;border-radius:20px;margin-right:0.4rem;}
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#home">
+      <div style="width:46px;height:46px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;margin-right:0.5rem;">
+        V
+      </div>
+      <div>
+        <div style="font-weight:700;">Vishal's Burgers</div>
+        <small style="font-size:11px;color:#6c757d;">Burgers • Salads • Mocktails</small>
+      </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="navMenu" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-2"><a class="btn btn-sm btn-outline-primary" href="#menu">Order Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero">
+  <div class="hero-inner">
+    <h1 class="fw-bold">Vishal's Burgers</h1>
+    <p class="lead mt-2">Freshly made burgers, crisp salads, and refreshing mocktails — cooked with love and served fast.</p>
+    <div class="mt-3">
+      <a class="btn btn-lg btn-warning me-2" href="#menu" style="background:var(--accent);border:none;">View Menu</a>
+      <a class="btn btn-lg btn-outline-light" href="#contact">Contact Us</a>
+    </div>
+  </div>
+</header>
+
+<main class="container my-5">
+
+  <!-- ABOUT / FEATURE -->
+  <section class="mb-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h2>Why customers love us</h2>
+        <p>Fresh patties, locally-sourced vegetables, and zesty house sauces. Affordable combos and friendly service make Vishal's a favourite for lunch and late-night bites.</p>
+        <ul>
+          <li>Quick pickup & friendly service</li>
+          <li>Quality ingredients and generous portions</li>
+          <li>Customizable burgers and healthy salad options</li>
+        </ul>
+        <div>
+          <span class="chip">Open: 11AM – 11PM</span>
+          <span class="chip">Cash & Cards accepted</span>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <!-- FEATURE IMAGE -->
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80" alt="Featured burger" class="img-fluid rounded shadow-sm">
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="mb-5">
+    <h2>Menu</h2>
+    <p class="text-muted">Burgers • Salads • Mocktails</p>
+
+    <div class="row g-4">
+      <!-- BURGERS -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card menu-item">
+          <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?q=80&w=2015&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Cheese Burger" class="card-img-top">
+          <div class="card-body">
+            <h5>Classic Cheese Burger</h5>
+            <p>Grilled patty, cheddar, lettuce, tomato, and our secret sauce. Served with fries.</p>
+            <strong>₹149</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card menu-item">
+          <img src="https://images.unsplash.com/photo-1598182198871-d3f4ab4fd181?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bacon Burger" class="card-img-top">
+          <div class="card-body">
+            <h5>Bacon Double Smash</h5>
+            <p>Double patties, crispy bacon, cheese, and chipotle mayo — a big favourite.</p>
+            <strong>₹249</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- SALADS -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card menu-item">
+          <img src="https://plus.unsplash.com/premium_photo-1673590981774-d9f534e0c617?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Salad" class="card-img-top">
+          <div class="card-body">
+            <h5>Garden Crunch Salad</h5>
+            <p>Greens, cherry tomatoes, cucumbers, roasted nuts, and tangy dressing.</p>
+            <strong>₹129</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- MOCKTAILS -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card menu-item">
+          <img src="https://plus.unsplash.com/premium_photo-1722194069219-16ec49c08625?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Mocktail" class="card-img-top">
+          <div class="card-body">
+            <h5>Virgin Mojito</h5>
+            <p>Refreshing mint, lime, and soda. Perfect with a spicy burger.</p>
+            <strong>₹89</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card menu-item">
+          <img src="https://plus.unsplash.com/premium_photo-1664648063548-50808d58f061?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Veg Burger" class="card-img-top">
+          <div class="card-body">
+            <h5>Crispy Veg Burger</h5>
+            <p>Crispy patty, lettuce, tomato, cheese, and house sauce.</p>
+            <strong>₹119</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="card menu-item">
+          <img src="https://plus.unsplash.com/premium_photo-1667215177072-6539146bc577?q=80&w=1064&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Greek Salad" class="card-img-top">
+          <div class="card-body">
+            <h5>Greek Salad</h5>
+            <p>Feta, olives, cucumber, greens and olive oil dressing.</p>
+            <strong>₹139</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="mb-5">
+    <h2>What customers say</h2>
+    <div class="testimonials-wrapper mt-3">
+      <div class="testimonials">
+        <div class="testimonial">
+          <div class="d-flex align-items-center mb-2">
+            <img src="https://images.unsplash.com/photo-1544006659-f0b21884ce1d?auto=format&fit=crop&w=80&q=60" alt="Sara">
+            <div><strong>Sara K.</strong><br><small class="text-muted">Regular</small></div>
+          </div>
+          <p>"The bacon double is insane — juicy patties and crisp bacon. Great value!"</p>
+        </div>
+
+        <div class="testimonial">
+          <div class="d-flex align-items-center mb-2">
+            <img src="https://images.unsplash.com/photo-1545996124-b3fa6e6f1af6?auto=format&fit=crop&w=80&q=60" alt="Ravi">
+            <div><strong>Ravi P.</strong><br><small class="text-muted">Student</small></div>
+          </div>
+          <p>"Quick service and friendly staff. Love the garden crunch salad."</p>
+        </div>
+
+        <div class="testimonial">
+          <div class="d-flex align-items-center mb-2">
+            <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=80&q=60" alt="Nehal">
+            <div><strong>Nehal S.</strong><br><small class="text-muted">Food blogger</small></div>
+          </div>
+          <p>"Best virgin mojito in the area — refreshing and perfectly balanced."</p>
+        </div>
+
+        <div class="testimonial">
+          <div class="d-flex align-items-center mb-2">
+            <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=80&q=60" alt="Arjun">
+            <div><strong>Arjun M.</strong><br><small class="text-muted">Local</small></div>
+          </div>
+          <p>"Friendly people, tasty burgers, and perfect mocktails. I keep coming back!"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="mb-5">
+    <h2>Contact Us</h2>
+    <p class="text-muted">Visit Vishal's Burgers at the market area or call to place an order.</p>
+
+    <ul class="list-unstyled">
+      <li><strong>Address:</strong> Near Uppal Market, opp NSL Arena, Hyderabad</li>
+      <li><strong>Phone:</strong> <a href="tel:+911234567890">+91 88841 72490</a></li>
+      <li><strong>Hours:</strong> 11:00 AM – 11:00 PM</li>
+    </ul>
+
+    <h5 class="mt-3">Send us a message</h5>
+    <form id="contactForm" class="needs-validation" novalidate>
+      <div class="mb-2">
+        <input class="form-control" type="text" id="name" placeholder="Your name" required>
+        <div class="invalid-feedback">Please enter your name.</div>
+      </div>
+      <div class="mb-2">
+        <input class="form-control" type="email" id="email" placeholder="Your email" required>
+        <div class="invalid-feedback">Please enter a valid email.</div>
+      </div>
+      <div class="mb-2">
+        <textarea class="form-control" id="message" rows="3" placeholder="Message / Order details" required></textarea>
+        <div class="invalid-feedback">Please enter a message.</div>
+      </div>
+      <button class="btn btn-primary" type="submit">Send Message</button>
+    </form>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <div>
+      <strong>Vishal's Burgers</strong><br>
+      <small>Near Main Market • Open daily 11AM–11PM</small>
+    </div>
+    <div class="text-md-end mt-3 mt-md-0">
+      <small>Follow us: <a class="text-white" href="#">Instagram</a> • <a class="text-white" href="#">Facebook</a></small>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // Form validation demo
+  (function(){
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!form.checkValidity()){
+        form.classList.add('was-validated');
+        return;
+      }
+      alert('Thanks! Your message has been received (demo form).');
+      form.reset();
+      form.classList.remove('was-validated');
+    });
+  })();
+
+  // Smooth scroll
+  document.querySelectorAll('a.nav-link[href^="#"], a.btn[href^="#"]').forEach(a=>{
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      const target=document.querySelector(this.getAttribute('href'));
+      if(target)target.scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  // Automatic testimonial scroll
+  const testimonialsContainer = document.querySelector('.testimonials');
+  let scrollAmount = 0;
+  const scrollStep = 1; // pixels per interval
+  function autoScrollTestimonials(){
+    scrollAmount += scrollStep;
+    if(scrollAmount > testimonialsContainer.scrollWidth - testimonialsContainer.clientWidth){
+      scrollAmount = 0;
+    }
+    testimonialsContainer.scrollTo({
+      left: scrollAmount,
+      behavior: 'auto'
+    });
+  }
+  setInterval(autoScrollTestimonials, 20); // scroll speed (lower is faster)
+</script>
+
+</body>
+</html>
